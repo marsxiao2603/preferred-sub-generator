@@ -1,3 +1,4 @@
+# chore: re-register schedule 2026-12-10 (new fork)
 name: China Host Check (Globalping)
 
 # 国内域名体检 + 「IP × 你的域名」组合实测，每 6 小时一轮（与 china-probe 错开）。
